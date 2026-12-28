@@ -10,33 +10,349 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DisclaimerRouteImport } from './routes/disclaimer'
+import { Route as FaqsRouteImport } from './routes/faqs'
+import { Route as FeedbackRouteImport } from './routes/feedback'
+import { Route as FindSupportRouteImport } from './routes/find-support'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as GlossaryRouteImport } from './routes/glossary'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SignInRouteImport } from './routes/sign-in'
+import { Route as SitemapRouteImport } from './routes/sitemap'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TrackRouteImport } from './routes/track'
+import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as OrganisationsIndexRouteImport } from './routes/organisations.index'
+import { Route as OrganisationsOrgIdRouteImport } from './routes/organisations.$orgId'
+import { Route as ProjectsIndexRouteImport } from './routes/projects.index'
+import { Route as ProjectsProjectIdRouteImport } from './routes/projects.$projectId'
+import { Route as RegisterKindRouteImport } from './routes/register.$kind'
+import { Route as RfpsIndexRouteImport } from './routes/rfps.index'
+import { Route as RfpsRfpIdRouteImport } from './routes/rfps.$rfpId'
+import { Route as DashboardRoleIndexRouteImport } from './routes/dashboard.$role.index'
+import { Route as DashboardRoleSectionRouteImport } from './routes/dashboard.$role.$section'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DisclaimerRoute = DisclaimerRouteImport.update({
+  id: '/disclaimer',
+  path: '/disclaimer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqsRoute = FaqsRouteImport.update({
+  id: '/faqs',
+  path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FeedbackRoute = FeedbackRouteImport.update({
+  id: '/feedback',
+  path: '/feedback',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FindSupportRoute = FindSupportRouteImport.update({
+  id: '/find-support',
+  path: '/find-support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
+  id: '/forgot-password',
+  path: '/forgot-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GlossaryRoute = GlossaryRouteImport.update({
+  id: '/glossary',
+  path: '/glossary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignInRoute = SignInRouteImport.update({
+  id: '/sign-in',
+  path: '/sign-in',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapRoute = SitemapRouteImport.update({
+  id: '/sitemap',
+  path: '/sitemap',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TrackRoute = TrackRouteImport.update({
+  id: '/track',
+  path: '/track',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardIndexRoute = DashboardIndexRouteImport.update({
+  id: '/dashboard/',
+  path: '/dashboard/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrganisationsIndexRoute = OrganisationsIndexRouteImport.update({
+  id: '/organisations/',
+  path: '/organisations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrganisationsOrgIdRoute = OrganisationsOrgIdRouteImport.update({
+  id: '/organisations/$orgId',
+  path: '/organisations/$orgId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsIndexRoute = ProjectsIndexRouteImport.update({
+  id: '/projects/',
+  path: '/projects/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsProjectIdRoute = ProjectsProjectIdRouteImport.update({
+  id: '/projects/$projectId',
+  path: '/projects/$projectId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterKindRoute = RegisterKindRouteImport.update({
+  id: '/register/$kind',
+  path: '/register/$kind',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RfpsIndexRoute = RfpsIndexRouteImport.update({
+  id: '/rfps/',
+  path: '/rfps/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RfpsRfpIdRoute = RfpsRfpIdRouteImport.update({
+  id: '/rfps/$rfpId',
+  path: '/rfps/$rfpId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardRoleIndexRoute = DashboardRoleIndexRouteImport.update({
+  id: '/dashboard/$role/',
+  path: '/dashboard/$role/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardRoleSectionRoute = DashboardRoleSectionRouteImport.update({
+  id: '/dashboard/$role/$section',
+  path: '/dashboard/$role/$section',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/faqs': typeof FaqsRoute
+  '/feedback': typeof FeedbackRoute
+  '/find-support': typeof FindSupportRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/glossary': typeof GlossaryRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy': typeof PrivacyRoute
+  '/sign-in': typeof SignInRoute
+  '/sitemap': typeof SitemapRoute
+  '/terms': typeof TermsRoute
+  '/track': typeof TrackRoute
+  '/organisations/$orgId': typeof OrganisationsOrgIdRoute
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/register/$kind': typeof RegisterKindRoute
+  '/rfps/$rfpId': typeof RfpsRfpIdRoute
+  '/dashboard/': typeof DashboardIndexRoute
+  '/organisations/': typeof OrganisationsIndexRoute
+  '/projects/': typeof ProjectsIndexRoute
+  '/rfps/': typeof RfpsIndexRoute
+  '/dashboard/$role/$section': typeof DashboardRoleSectionRoute
+  '/dashboard/$role/': typeof DashboardRoleIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/faqs': typeof FaqsRoute
+  '/feedback': typeof FeedbackRoute
+  '/find-support': typeof FindSupportRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/glossary': typeof GlossaryRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy': typeof PrivacyRoute
+  '/sign-in': typeof SignInRoute
+  '/sitemap': typeof SitemapRoute
+  '/terms': typeof TermsRoute
+  '/track': typeof TrackRoute
+  '/organisations/$orgId': typeof OrganisationsOrgIdRoute
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/register/$kind': typeof RegisterKindRoute
+  '/rfps/$rfpId': typeof RfpsRfpIdRoute
+  '/dashboard': typeof DashboardIndexRoute
+  '/organisations': typeof OrganisationsIndexRoute
+  '/projects': typeof ProjectsIndexRoute
+  '/rfps': typeof RfpsIndexRoute
+  '/dashboard/$role/$section': typeof DashboardRoleSectionRoute
+  '/dashboard/$role': typeof DashboardRoleIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/faqs': typeof FaqsRoute
+  '/feedback': typeof FeedbackRoute
+  '/find-support': typeof FindSupportRoute
+  '/forgot-password': typeof ForgotPasswordRoute
+  '/glossary': typeof GlossaryRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/privacy': typeof PrivacyRoute
+  '/sign-in': typeof SignInRoute
+  '/sitemap': typeof SitemapRoute
+  '/terms': typeof TermsRoute
+  '/track': typeof TrackRoute
+  '/organisations/$orgId': typeof OrganisationsOrgIdRoute
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/register/$kind': typeof RegisterKindRoute
+  '/rfps/$rfpId': typeof RfpsRfpIdRoute
+  '/dashboard/': typeof DashboardIndexRoute
+  '/organisations/': typeof OrganisationsIndexRoute
+  '/projects/': typeof ProjectsIndexRoute
+  '/rfps/': typeof RfpsIndexRoute
+  '/dashboard/$role/$section': typeof DashboardRoleSectionRoute
+  '/dashboard/$role/': typeof DashboardRoleIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclaimer'
+    | '/faqs'
+    | '/feedback'
+    | '/find-support'
+    | '/forgot-password'
+    | '/glossary'
+    | '/how-it-works'
+    | '/privacy'
+    | '/sign-in'
+    | '/sitemap'
+    | '/terms'
+    | '/track'
+    | '/organisations/$orgId'
+    | '/projects/$projectId'
+    | '/register/$kind'
+    | '/rfps/$rfpId'
+    | '/dashboard/'
+    | '/organisations/'
+    | '/projects/'
+    | '/rfps/'
+    | '/dashboard/$role/$section'
+    | '/dashboard/$role/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclaimer'
+    | '/faqs'
+    | '/feedback'
+    | '/find-support'
+    | '/forgot-password'
+    | '/glossary'
+    | '/how-it-works'
+    | '/privacy'
+    | '/sign-in'
+    | '/sitemap'
+    | '/terms'
+    | '/track'
+    | '/organisations/$orgId'
+    | '/projects/$projectId'
+    | '/register/$kind'
+    | '/rfps/$rfpId'
+    | '/dashboard'
+    | '/organisations'
+    | '/projects'
+    | '/rfps'
+    | '/dashboard/$role/$section'
+    | '/dashboard/$role'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclaimer'
+    | '/faqs'
+    | '/feedback'
+    | '/find-support'
+    | '/forgot-password'
+    | '/glossary'
+    | '/how-it-works'
+    | '/privacy'
+    | '/sign-in'
+    | '/sitemap'
+    | '/terms'
+    | '/track'
+    | '/organisations/$orgId'
+    | '/projects/$projectId'
+    | '/register/$kind'
+    | '/rfps/$rfpId'
+    | '/dashboard/'
+    | '/organisations/'
+    | '/projects/'
+    | '/rfps/'
+    | '/dashboard/$role/$section'
+    | '/dashboard/$role/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  DisclaimerRoute: typeof DisclaimerRoute
+  FaqsRoute: typeof FaqsRoute
+  FeedbackRoute: typeof FeedbackRoute
+  FindSupportRoute: typeof FindSupportRoute
+  ForgotPasswordRoute: typeof ForgotPasswordRoute
+  GlossaryRoute: typeof GlossaryRoute
+  HowItWorksRoute: typeof HowItWorksRoute
+  PrivacyRoute: typeof PrivacyRoute
+  SignInRoute: typeof SignInRoute
+  SitemapRoute: typeof SitemapRoute
+  TermsRoute: typeof TermsRoute
+  TrackRoute: typeof TrackRoute
+  OrganisationsOrgIdRoute: typeof OrganisationsOrgIdRoute
+  ProjectsProjectIdRoute: typeof ProjectsProjectIdRoute
+  RegisterKindRoute: typeof RegisterKindRoute
+  RfpsRfpIdRoute: typeof RfpsRfpIdRoute
+  DashboardIndexRoute: typeof DashboardIndexRoute
+  OrganisationsIndexRoute: typeof OrganisationsIndexRoute
+  ProjectsIndexRoute: typeof ProjectsIndexRoute
+  RfpsIndexRoute: typeof RfpsIndexRoute
+  DashboardRoleSectionRoute: typeof DashboardRoleSectionRoute
+  DashboardRoleIndexRoute: typeof DashboardRoleIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +364,203 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/disclaimer': {
+      id: '/disclaimer'
+      path: '/disclaimer'
+      fullPath: '/disclaimer'
+      preLoaderRoute: typeof DisclaimerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faqs': {
+      id: '/faqs'
+      path: '/faqs'
+      fullPath: '/faqs'
+      preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/feedback': {
+      id: '/feedback'
+      path: '/feedback'
+      fullPath: '/feedback'
+      preLoaderRoute: typeof FeedbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/find-support': {
+      id: '/find-support'
+      path: '/find-support'
+      fullPath: '/find-support'
+      preLoaderRoute: typeof FindSupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/forgot-password': {
+      id: '/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof ForgotPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/glossary': {
+      id: '/glossary'
+      path: '/glossary'
+      fullPath: '/glossary'
+      preLoaderRoute: typeof GlossaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sign-in': {
+      id: '/sign-in'
+      path: '/sign-in'
+      fullPath: '/sign-in'
+      preLoaderRoute: typeof SignInRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap': {
+      id: '/sitemap'
+      path: '/sitemap'
+      fullPath: '/sitemap'
+      preLoaderRoute: typeof SitemapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/track': {
+      id: '/track'
+      path: '/track'
+      fullPath: '/track'
+      preLoaderRoute: typeof TrackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/': {
+      id: '/dashboard/'
+      path: '/dashboard'
+      fullPath: '/dashboard/'
+      preLoaderRoute: typeof DashboardIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/organisations/': {
+      id: '/organisations/'
+      path: '/organisations'
+      fullPath: '/organisations/'
+      preLoaderRoute: typeof OrganisationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/organisations/$orgId': {
+      id: '/organisations/$orgId'
+      path: '/organisations/$orgId'
+      fullPath: '/organisations/$orgId'
+      preLoaderRoute: typeof OrganisationsOrgIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/': {
+      id: '/projects/'
+      path: '/projects'
+      fullPath: '/projects/'
+      preLoaderRoute: typeof ProjectsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/$projectId': {
+      id: '/projects/$projectId'
+      path: '/projects/$projectId'
+      fullPath: '/projects/$projectId'
+      preLoaderRoute: typeof ProjectsProjectIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register/$kind': {
+      id: '/register/$kind'
+      path: '/register/$kind'
+      fullPath: '/register/$kind'
+      preLoaderRoute: typeof RegisterKindRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rfps/': {
+      id: '/rfps/'
+      path: '/rfps'
+      fullPath: '/rfps/'
+      preLoaderRoute: typeof RfpsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rfps/$rfpId': {
+      id: '/rfps/$rfpId'
+      path: '/rfps/$rfpId'
+      fullPath: '/rfps/$rfpId'
+      preLoaderRoute: typeof RfpsRfpIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/$role/': {
+      id: '/dashboard/$role/'
+      path: '/dashboard/$role'
+      fullPath: '/dashboard/$role/'
+      preLoaderRoute: typeof DashboardRoleIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/$role/$section': {
+      id: '/dashboard/$role/$section'
+      path: '/dashboard/$role/$section'
+      fullPath: '/dashboard/$role/$section'
+      preLoaderRoute: typeof DashboardRoleSectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  DisclaimerRoute: DisclaimerRoute,
+  FaqsRoute: FaqsRoute,
+  FeedbackRoute: FeedbackRoute,
+  FindSupportRoute: FindSupportRoute,
+  ForgotPasswordRoute: ForgotPasswordRoute,
+  GlossaryRoute: GlossaryRoute,
+  HowItWorksRoute: HowItWorksRoute,
+  PrivacyRoute: PrivacyRoute,
+  SignInRoute: SignInRoute,
+  SitemapRoute: SitemapRoute,
+  TermsRoute: TermsRoute,
+  TrackRoute: TrackRoute,
+  OrganisationsOrgIdRoute: OrganisationsOrgIdRoute,
+  ProjectsProjectIdRoute: ProjectsProjectIdRoute,
+  RegisterKindRoute: RegisterKindRoute,
+  RfpsRfpIdRoute: RfpsRfpIdRoute,
+  DashboardIndexRoute: DashboardIndexRoute,
+  OrganisationsIndexRoute: OrganisationsIndexRoute,
+  ProjectsIndexRoute: ProjectsIndexRoute,
+  RfpsIndexRoute: RfpsIndexRoute,
+  DashboardRoleSectionRoute: DashboardRoleSectionRoute,
+  DashboardRoleIndexRoute: DashboardRoleIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
